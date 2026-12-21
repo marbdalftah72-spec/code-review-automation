@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-review-automation"
+version = "1.0.0"
+description = "Automated code review platform: static analysis, security, complexity, duplication, reporting and persistence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+code-review = "code_review_automation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
